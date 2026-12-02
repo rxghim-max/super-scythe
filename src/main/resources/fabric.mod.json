@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "super_scythe",
+  "version": "${version}",
+  "name": "Super Scythe",
+  "description": "A legendary upgraded Mace: a scythe with a grappling chain, Strength I, and a Dark Tracker.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.superscythe.SuperScytheMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

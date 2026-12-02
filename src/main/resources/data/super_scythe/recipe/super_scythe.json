@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["NSN", "CMC", " B "],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "S": "minecraft:nether_star",
+    "C": "minecraft:iron_chain",
+    "M": "minecraft:mace",
+    "B": "minecraft:breeze_rod"
+  },
+  "result": { "id": "super_scythe:super_scythe", "count": 1 }
+}
